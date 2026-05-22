@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout - FoodHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="checkout">
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-badge">F</div><div>FoodHub Checkout</div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <button class="danger-btn" data-logout>Logout</button>
+      </nav>
+    </header>
+
+    <main class="section split">
+      <section class="dash-card">
+        <span class="eyebrow">Booking</span>
+        <h1>Confirm your order</h1>
+        <div class="checkout-food" data-checkout-food>
+          <p class="muted">Loading selected food item...</p>
+        </div>
+      </section>
+
+      <section class="dash-card">
+        <span class="eyebrow">Payment</span>
+        <h2>Complete your order</h2>
+        <form class="stack" data-checkout-form>
+          <div class="stack">
+            <label class="notice">
+              <input type="radio" name="paymentMethod" value="CARD" checked>
+              Pay by Card
+            </label>
+            <label class="notice">
+              <input type="radio" name="paymentMethod" value="COD">
+              Cash on Delivery
+            </label>
+          </div>
+          <div class="form-grid">
+            <input class="field" name="customerName" placeholder="Full name" required>
+            <input class="field" name="phone" placeholder="Phone number" required>
+          </div>
+          <textarea class="textarea" name="address" placeholder="Delivery address" required></textarea>
+          <div class="form-grid">
+            <input class="field" name="quantity" type="number" min="1" value="1" required>
+            <input class="field" name="cardName" placeholder="Name on card" required>
+          </div>
+          <div class="form-grid" data-card-fields>
+            <input class="field" name="cardNumber" placeholder="Card number" inputmode="numeric" required>
+            <input class="field" name="expiry" placeholder="MM/YY" required>
+          </div>
+          <div class="form-grid" data-card-fields>
+            <input class="field" name="cvv" placeholder="CVV" inputmode="numeric" required>
+            <input class="field" name="note" placeholder="Order note (optional)">
+          </div>
+          <div class="notice">
+            <strong data-checkout-total>$0.00</strong>
+            <div class="muted">Choose card payment or cash on delivery. This will create the order and move it to your dashboard.</div>
+          </div>
+          <button class="primary-btn" type="submit">Pay & Place Order</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

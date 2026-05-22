@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - FoodHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="admin">
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-badge">A</div><div>FoodHub Admin</div></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">User Dashboard</a>
+        <button class="danger-btn" data-logout>Logout</button>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="section-head"><div><span class="eyebrow">Control room</span><h1 data-admin-name>Loading...</h1></div></div>
+      <div class="stats">
+        <div class="stat"><strong data-summary-foods>0</strong><span class="muted">Food items</span></div>
+        <div class="stat"><strong data-summary-users>0</strong><span class="muted">Users</span></div>
+        <div class="stat"><strong data-summary-orders>0</strong><span class="muted">Orders</span></div>
+        <div class="stat"><strong data-summary-reviews>0</strong><span class="muted">Reviews</span></div>
+      </div>
+    </section>
+
+    <section class="section split" id="food-form">
+      <div class="admin-card">
+        <span class="eyebrow">Food management</span>
+        <h2>Create or edit food items</h2>
+        <form class="stack" data-food-form>
+          <div class="form-grid">
+            <input class="field" name="name" placeholder="Food name" required>
+            <input class="field" name="category" placeholder="Category" required>
+          </div>
+          <textarea class="textarea" name="description" placeholder="Description" required></textarea>
+          <div class="form-grid">
+            <input class="field" name="price" type="number" step="0.01" placeholder="Price" required>
+            <input class="field" name="prepTimeMinutes" type="number" placeholder="Prep time (minutes)" required>
+          </div>
+          <input class="field" name="imageUrl" placeholder="Image URL" required>
+          <div class="form-grid">
+            <label class="notice"><input type="checkbox" name="available" checked> Available</label>
+            <label class="notice"><input type="checkbox" name="featured"> Featured</label>
+          </div>
+          <button class="primary-btn" type="submit" data-food-submit>Create Food Item</button>
+        </form>
+      </div>
+
+      <div class="admin-card table-wrap">
+        <div class="section-head"><div><span class="eyebrow">Food inventory</span><h2>Manage menu items</h2></div></div>
+        <table>
+          <thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody data-admin-foods></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="admin-card table-wrap">
+        <div class="section-head"><div><span class="eyebrow">User management</span><h2>Manage accounts</h2></div></div>
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Actions</th></tr></thead>
+          <tbody data-admin-users></tbody>
+        </table>
+      </div>
+
+      <div class="admin-card table-wrap">
+        <div class="section-head"><div><span class="eyebrow">Order management</span><h2>Accept and update orders</h2></div></div>
+        <table>
+          <thead><tr><th>User</th><th>Food</th><th>Total</th><th>Status</th><th>Update</th></tr></thead>
+          <tbody data-admin-orders></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="admin-card table-wrap">
+        <div class="section-head"><div><span class="eyebrow">Review moderation</span><h2>Approve or remove reviews</h2></div></div>
+        <table>
+          <thead><tr><th>User</th><th>Food</th><th>Rating</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody data-admin-reviews></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

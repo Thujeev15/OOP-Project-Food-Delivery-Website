@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodHub - Food Delivery Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="landing">
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">F</div>
+        <div>
+          <div>FoodHub</div>
+          <small class="muted">University project delivery platform</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#featured">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="login.html">Login</a>
+        <a class="primary-btn" href="dashboard.html">User Dashboard</a>
+      </nav>
+    </header>
+
+    <main class="hero relative">
+      <div class="hero-glow"></div>
+      <section class="hero-panel">
+        <span class="eyebrow">Fast booking • live order status • admin control</span>
+        <h1>Order food with a premium delivery experience.</h1>
+        <p data-hero-user>Fresh meals, fast delivery, and a polished dashboard for both customers and admins.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="login.html">Start Ordering</a>
+          <a class="ghost-btn" href="#featured">Explore Menu</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>24/7</strong><span class="muted">Ordering availability</span></div>
+          <div class="stat"><strong>Live</strong><span class="muted">Status tracking</span></div>
+          <div class="stat"><strong>Admin</strong><span class="muted">Full management</span></div>
+        </div>
+      </section>
+
+      <aside class="side-stack">
+        <section class="promo-card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Food delivery hero image">
+          <div style="margin-top: 16px;">
+            <span class="pill">Restaurant-grade UI</span>
+            <h3>Designed for a professional semester project.</h3>
+            <p class="muted">A modern interface with clean booking flow, user dashboard, and admin tools for food, users, reviews, and orders.</p>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <section id="featured" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Featured dishes</span>
+          <h2>Best sellers ready to book</h2>
+        </div>
+        <a class="soft-btn" href="dashboard.html">Open Dashboard</a>
+      </div>
+      <div class="grid food-grid" data-featured-foods></div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Customer voices</span>
+          <h2>Approved reviews</h2>
+        </div>
+      </div>
+      <div class="grid food-grid" data-public-reviews></div>
+    </section>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
