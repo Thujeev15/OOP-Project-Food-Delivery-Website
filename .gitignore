@@ -1,0 +1,4 @@
+oracleJdk-26.jdk/
+mongo-data/
+target/
+.DS_Store
